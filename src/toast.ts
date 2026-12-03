@@ -83,6 +83,19 @@ export function createToast({ getVerdict, getAvailability }: ToastOptions): Toas
   }
 
   function positionToast(tile: HTMLElement, toast: HTMLElement) {
+    // Phones: a bottom-anchored sheet across the viewport. The tile-anchored
+    // placement has nowhere to go on a short screen — its only flip is above
+    // the tile, which clamps to the top edge and covers the header — and a
+    // full-width sheet is thumb-reachable and never wider than the screen.
+    const narrow = typeof window.matchMedia === 'function' && window.matchMedia('(max-width: 640px)').matches;
+    if (narrow) {
+      toast.style.left = '8px';
+      toast.style.right = '8px';
+      toast.style.top = 'auto';
+      toast.style.bottom = '8px';
+      toast.style.width = 'auto';
+      return;
+    }
     const r = tile.getBoundingClientRect();
     const tw = toast.offsetWidth, th = toast.offsetHeight;
     let x = r.left + r.width / 2 - tw / 2;
