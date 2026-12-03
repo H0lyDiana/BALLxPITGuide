@@ -8,7 +8,7 @@ A fan-made companion site for the game **Ball x Pit** (© Kenomi LLC / Kenny Sun
 an evolution-recipes browser, a character-synergy checker, a character-quirk
 reference, and a fusion composer. Static Astro 5 site with one vanilla-TS
 interactive island, deployed to GitHub Pages at
-https://h0lydiana.github.io/ball-x-pit-companion/.
+https://h0lydiana.github.io/BALLxPITGuide/.
 
 Public overview: `README.md`. Domain vocabulary: `GLOSSARY.md`.
 
@@ -142,7 +142,7 @@ checked-in data, so the invariants are written once.
    faithful only because every multi-recipe entity factorizes into per-slot
    alternates (`factorizesIntoSlots`). The renderer only injects icon markup.
 6. **Icon paths are base-relative.** The site deploys under
-   `/ball-x-pit-companion/`; `iconUrl` throws on a leading `/`.
+   `/BALLxPITGuide/`; `iconUrl` throws on a leading `/`.
 7. **Synergy rules.** Characters carry `{ tag, verdict, note }`; the
    `*passives` wildcard matches every passive; with two characters selected
    **red wins** and notes join with ` · `.

@@ -1,8 +1,8 @@
 # Ball x Pit Companion
 
-**🔗 Live site: [h0lydiana.github.io/ball-x-pit-companion](https://h0lydiana.github.io/ball-x-pit-companion/)**
+**🔗 Live site: [h0lydiana.github.io/BALLxPITGuide](https://h0lydiana.github.io/BALLxPITGuide/)**
 
-**📦 Repository: [github.com/H0lyDiana/ball-x-pit-companion](https://github.com/H0lyDiana/ball-x-pit-companion)**
+**📦 Repository: [github.com/H0lyDiana/BALLxPITGuide](https://github.com/H0lyDiana/BALLxPITGuide)**
 
 [简体中文](README.md)
 
@@ -135,7 +135,7 @@ balls, so it covers the base-game catalog only. The distilled mechanics live in
 
 GitHub Actions (`.github/workflows/deploy.yml`) runs the test suite on every
 push to `main` and every PR, then builds with Astro and deploys to GitHub Pages
-at <https://h0lydiana.github.io/ball-x-pit-companion/>.
+at <https://h0lydiana.github.io/BALLxPITGuide/>.
 
 ## Credits & license
 

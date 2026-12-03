@@ -1,8 +1,8 @@
 # 球比伦战记 · 图鉴伴侣（BALL x PIT Companion）
 
-**🔗 线上站点：[h0lydiana.github.io/ball-x-pit-companion](https://h0lydiana.github.io/ball-x-pit-companion/)**
+**🔗 线上站点：[h0lydiana.github.io/BALLxPITGuide](https://h0lydiana.github.io/BALLxPITGuide/)**
 
-**📦 仓库：[github.com/H0lyDiana/ball-x-pit-companion](https://github.com/H0lyDiana/ball-x-pit-companion)**
+**📦 仓库：[github.com/H0lyDiana/BALLxPITGuide](https://github.com/H0lyDiana/BALLxPITGuide)**
 
 [English README](README.en.md)
 
@@ -128,7 +128,7 @@ npm run build     # astro build → dist/
 
 GitHub Actions（`.github/workflows/deploy.yml`）在每次推送 `main` 和每个 PR 上
 运行测试套件，然后用 Astro 构建并部署到 GitHub Pages。本次部署地址：
-<https://h0lydiana.github.io/ball-x-pit-companion/>。
+<https://h0lydiana.github.io/BALLxPITGuide/>。
 
 ## 致谢与许可
 
